@@ -40,6 +40,11 @@ button:disabled{opacity:.6;cursor:wait}
 .about img{width:84px;height:84px;border-radius:50%;object-fit:cover;flex:none}
 .about p{margin:0;color:var(--muted);font-size:16px}.about b{color:var(--fg)}
 footer{margin-top:36px;color:var(--muted);font-size:14px}
+.cta{display:block;text-align:center;text-decoration:none;margin:6px 0 10px;padding:18px;border-radius:999px;background:var(--accent);color:#0E1A14;font:700 18px var(--display)}
+.cta small{display:block;font:500 13px var(--display);opacity:.8;margin-top:2px}
+.note{font-size:14px;color:var(--muted);text-align:center;margin:0 0 6px}
+.embed{margin-top:18px}
+@media(max-width:860px){.embed{display:none}}
 @media(max-width:860px){.hero{grid-template-columns:1fr;gap:22px;margin-top:22px}.sub{font-size:17px}.desk{display:none}}
 @media(min-width:861px){.mob{display:none}}
 </style>
@@ -52,27 +57,20 @@ footer{margin-top:36px;color:var(--muted);font-size:14px}
   <span class="tag">Aula on-line e gratuita · quinta, 10/12, 20h</span>
   <h1>Do briefing à desmontagem: organize um evento corporativo passo a passo, <em>até o último pagamento.</em></h1>
   <p class="sub">Numa aula on-line e gratuita, eu te mostro os cinco passos e os cinco erros que mantêm qualquer pessoa no improviso.</p>
-  <div class="desk">
-   <ul class="get">
-    <li>Os cinco passos do briefing ao último pagamento</li>
-    <li>Os cinco erros mais caros de um evento corporativo</li>
-    <li>A pergunta de briefing que mais me salvou em 20 anos</li>
-   </ul>
-  </div>
- </div>
- <div class="fcard">
-  <h2>Garanta sua vaga</h2>
-  <p class="when">Quinta, 10 de dezembro, às 20h · on-line e gratuita</p>
-  <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSdB9nSa1HDOEKPGM6Mb6ohWwvPbsVQrPNhSnICI_z0UcrJERg/viewform?embedded=true" title="Formulário de inscrição" loading="eager">Carregando…</iframe>
-  <p class="lgpd">Seus dados são usados só para os avisos desta aula e do curso, nunca são repassados. Para sair da lista ou pedir a exclusão, escreva para privacidade@carbonoproducao.com.br.</p>
-  <p class="lgpd">O formulário não abriu? <a href="https://docs.google.com/forms/d/e/1FAIpQLSdB9nSa1HDOEKPGM6Mb6ohWwvPbsVQrPNhSnICI_z0UcrJERg/viewform" target="_blank" rel="noopener" style="color:var(--accent)">Inscreva-se por aqui</a>.</p>
- </div>
- <div class="mob">
+  <a class="cta mob" href="https://docs.google.com/forms/d/e/1FAIpQLSdB9nSa1HDOEKPGM6Mb6ohWwvPbsVQrPNhSnICI_z0UcrJERg/viewform">Quero minha vaga gratuita<small>Leva menos de 1 minuto</small></a>
   <ul class="get">
    <li>Os cinco passos do briefing ao último pagamento</li>
    <li>Os cinco erros mais caros de um evento corporativo</li>
    <li>A pergunta de briefing que mais me salvou em 20 anos</li>
   </ul>
+ </div>
+ <div class="fcard">
+  <h2>Garanta sua vaga</h2>
+  <p class="when">Quinta, 10 de dezembro, às 20h · on-line e gratuita</p>
+  <a class="cta" href="https://docs.google.com/forms/d/e/1FAIpQLSdB9nSa1HDOEKPGM6Mb6ohWwvPbsVQrPNhSnICI_z0UcrJERg/viewform">Quero minha vaga gratuita<small>Leva menos de 1 minuto</small></a>
+  <p class="note">Pede só nome, e-mail e WhatsApp.</p>
+  <div class="embed"><iframe src="https://docs.google.com/forms/d/e/1FAIpQLSdB9nSa1HDOEKPGM6Mb6ohWwvPbsVQrPNhSnICI_z0UcrJERg/viewform?embedded=true" title="Formulário de inscrição" loading="lazy">Carregando…</iframe></div>
+  <p class="lgpd">Seus dados são usados só para os avisos desta aula e do curso, nunca são repassados. Para sair da lista ou pedir a exclusão, escreva para privacidade@carbonoproducao.com.br.</p>
  </div>
 </div>
 <div class="about">
